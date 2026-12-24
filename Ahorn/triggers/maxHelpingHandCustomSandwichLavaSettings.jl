@@ -3,7 +3,7 @@
 using ..Ahorn, Maple
 
 @mapdef Trigger "MaxHelpingHand/CustomSandwichLavaSettingsTrigger" CustomSandwichLavaSettingsTrigger(x::Integer, y::Integer, width::Integer=Maple.defaultTriggerWidth, height::Integer=Maple.defaultTriggerHeight,
-    onlyOnce::Bool=false, direction::String="CoreModeBased", speed::Number=20.0)
+    onlyOnce::Bool=false, direction::String="CoreModeBased", speed::Number=20.0, resetSpeed::Number=128.0)
 
 const directions = String["AlwaysUp", "AlwaysDown", "CoreModeBased"]
 

@@ -92,6 +92,7 @@ entities.MaxHelpingHand/CustomMemorialWithDreamingAttribute.attributes.descripti
 entities.MaxHelpingHand/CustomSandwichLava.placements.name.lava_sandwich=Sandwich Lava (Customizable)
 entities.MaxHelpingHand/CustomSandwichLava.attributes.description.direction=Changes the sandwich lava direction. CoreModeBased is the same behaviour as vanilla, depending on core mode.
 entities.MaxHelpingHand/CustomSandwichLava.attributes.description.speed=Changes the speed the lava is moving at, in pixels per second. Vanilla value is 20.
+entities.MaxHelpingHand/CustomSandwichLava.attributes.description.resetSpeed=Changes the speed of the lava when it moves back to its starting position after being disabled. Vanilla value is 128.
 entities.MaxHelpingHand/CustomSandwichLava.attributes.description.sandwichGap=The gap in pixels between both sides of the lava. Vanilla value is 160.
 entities.MaxHelpingHand/CustomSandwichLava.attributes.description.hotEdgeColor=The color at the edge of the lava when in Hot mode.
 entities.MaxHelpingHand/CustomSandwichLava.attributes.description.hotSurfaceColor=The color at the surface of the lava when in Hot mode.
@@ -960,6 +961,7 @@ triggers.MaxHelpingHand/CustomSandwichLavaSettingsTrigger.placements.name.trigge
 triggers.MaxHelpingHand/CustomSandwichLavaSettingsTrigger.attributes.description.onlyOnce=If enabled, the settings will change only on the first time the player enters the trigger.
 triggers.MaxHelpingHand/CustomSandwichLavaSettingsTrigger.attributes.description.direction=Changes the sandwich lava direction. CoreModeBased is the same behaviour as vanilla, depending on core mode.
 triggers.MaxHelpingHand/CustomSandwichLavaSettingsTrigger.attributes.description.speed=Changes the speed the lava is moving at, in pixels per second. Vanilla value is 20.
+triggers.MaxHelpingHand/CustomSandwichLavaSettingsTrigger.attributes.description.resetSpeed=Changes the speed of the lava when it moves back to its starting position after being disabled. Vanilla value is 128.
 
 # Disable Ice Physics Trigger
 triggers.MaxHelpingHand/DisableIcePhysicsTrigger.placements.name.trigger=Disable Ice Physics
